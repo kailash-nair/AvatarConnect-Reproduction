@@ -1,0 +1,24 @@
+name: avatarconnect
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pip:
+    - fastapi==0.104.1
+    - uvicorn==0.24.0
+    - python-multipart==0.0.6
+    - aiofiles==23.2.1
+    - pydantic==2.5.2
+    - groq==0.4.2
+    - kokoro>=0.9.4
+    - soundfile
+    - piper-tts
+    - requests
+    - python-dotenv
+    - tqdm

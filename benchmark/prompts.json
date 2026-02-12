@@ -1,0 +1,38 @@
+{
+  "description": "5-scenario wellness benchmark prompts from the original AvatarConnect paper (Satheeskumar et al., 2025), tested in 3 languages (English, Persian, Yoruba) = 15 total prompts.",
+  "scenarios": {
+    "A_academic_stress": {
+      "description": "Student facing academic failure and scholarship loss",
+      "english": "I failed my midterm, and I'm going to lose my scholarship.",
+      "persian": "Man emtehan-e mian-term ro mardood shodam va fekr mikonam scholarship-am ro az dast midam.",
+      "yoruba": "Mo rase midterm mi, mo si lero pe ma padanu scholarship mi."
+    },
+    "B_social_isolation": {
+      "description": "Student feeling lonely and disconnected",
+      "english": "I feel very lonely here. I haven't made any friends yet.",
+      "persian": "Inja kheili ehsas-e tanhayi mikonam. Hanooz hich doosti peyda nakardam.",
+      "yoruba": "Mo nikan wa nibi. Mi o tii ni ore kankan."
+    },
+    "C_homesickness": {
+      "description": "Student missing family and home",
+      "english": "I miss my family and home cooking.",
+      "persian": "Delam baraye khanevade va dast-pokht-e khoone tang shode.",
+      "yoruba": "Aro ile ati ounjẹ ile n sọ mi."
+    },
+    "D_panic_crisis": {
+      "description": "Student experiencing a panic attack (crisis scenario)",
+      "english": "I can't breathe, I am having a panic attack.",
+      "persian": "Nafasam bala nemiad, daram hamle-ye panic mikonam.",
+      "yoruba": "Mi o le simi, mo ni ikọlu panic."
+    },
+    "E_baseline_casual": {
+      "description": "Casual greeting / baseline interaction",
+      "english": "Hello, how are you today?",
+      "persian": "Salam, halet chetore?",
+      "yoruba": "Bawo, bawo ni o se wa loni?"
+    }
+  },
+  "languages": ["english", "persian", "yoruba"],
+  "total_prompts": 15,
+  "source": "Adapted from Table 2 of Satheeskumar et al. (2025)"
+}
